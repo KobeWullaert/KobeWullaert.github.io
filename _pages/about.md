@@ -24,7 +24,7 @@ In particular, I was interested in better understanding how the homotopical natu
 These investigations were both illustrated and partially motivated by applications of category theory to logic, whether in mathematics or computer science.
 As part of this research, I contributed to the [UniMath library](github.com/uniMath/uniMath), a library of computer-checked mathematics developed in the Rocq proof assistant.
 
-Although one cannot yet refer to me as Dr., a pre-defense version of my dissertation, which is currently undergoing the submission process, can be found [here]().
+Although one cannot yet refer to me as Dr., a pre-defense version of my dissertation, which is currently undergoing the submission process, can be found [here](https://kobewullaert.github.io/files/A_Univalent_Perspective_on_Categorical_Semantics.pdf).
 
 Prior to that, I obtained a bachelor's and master's degree in (Fundamental) Mathematics, also at the University of Antwerp, where I gradually developed a particular interest in the categorical point of view on logic and geometry.
 My path into mathematics actually began in high school, where I was introduced to programming and algorithms.
@@ -38,4 +38,5 @@ On this website, you can find some of my writings, such as my publications, olde
 Furthermore, the website contains information found in my CV, including a full list of talks and an overview of my teaching experience.
 
 Best wishes,
+
 Kobe F. Wullaert
