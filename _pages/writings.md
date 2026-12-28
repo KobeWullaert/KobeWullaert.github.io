@@ -24,7 +24,7 @@ author_profile: true
 
 * K. Wullaert, [R. Matthes](https://www.irit.fr/~Ralph.Matthes/), and [B. Ahrens](https://benediktahrens.gitlab.io/), 
   [Univalent Monoidal Categories](https://doi.org/10.4230/LIPIcs.TYPES.2022.15), 
-  in 28th International Conference on Types for Proofs and Programs (TYPES2022).
+  in 28th International Conference on Types for Proofs and Programs (TYPES 2022).
 
 
 ## Lecture Notes 
