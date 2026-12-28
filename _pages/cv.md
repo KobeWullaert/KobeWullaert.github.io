@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+published: false
 redirect_from:
   - /resume
 ---
@@ -11,9 +12,9 @@ redirect_from:
 
 Education
 ======
-* B.S. in Mathematics, University of Antwerp, 2019
-* M.S. in Fundamental Mathematics, University of Antwerp, 2021
-* Ph.D in Computer Science, Delft University of Technology, 2026 (expected)
+* B.Sc. in Mathematics, University of Antwerp, 2019
+* M.Sc. in Fundamental Mathematics, University of Antwerp, 2021
+* Ph.D, Delft University of Technology, 2027 (expected)
 
 Research activities
 ======
