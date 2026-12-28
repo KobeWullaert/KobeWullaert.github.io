@@ -18,7 +18,7 @@ This academic year, I am enrolled in the Master of Education at the University o
 For my master's thesis, I am diving into the literature on computational thinking, with the aim of understanding whether and how the mathematics and computer science curricula in secondary education can be unified.
 In parallel, I am developing a [computerized adaptive testing system](https://en.wikipedia.org/wiki/Computerized_adaptive_testing) in collaboration with a secondary school to assess students' mathematical proficiency upon entering secondary school.
 
-Previously, I was a PhD candidate at in the [the Programming Languages group](https://pl.ewi.tudelft.nl/) at TU Delft (the Netherlands).
+Previously, I was a PhD candidate in the [Programming Languages group](https://pl.ewi.tudelft.nl/) at TU Delft (the Netherlands).
 Under the supervision of [B. Ahrens](benediktahrens.gitlab.io/), I worked on the interplay between [homotopy type theory](en.wikipedia.org/wiki/Homotopy_type_theory) (HoTT, a.k.a. [univalent foundations](en.wikipedia.org/wiki/Univalent_foundations)) and [category theory](ncatlab.org/nlab/show/nPOV).
 In particular, I was interested in better understanding how the homotopical nature of HoTT manifests itself in the context of category theory.
 These investigations were both illustrated and partially motivated by applications of category theory to logic, whether in mathematics or computer science.

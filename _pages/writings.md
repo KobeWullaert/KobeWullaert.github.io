@@ -42,7 +42,7 @@ author_profile: true
 Below are some of my earlier writings, dating back to my time as a mathematics master student at the University of Antwerp.
 These were written as part of various courses, and reflect my interests at the time.
 
-* [Category Theory](https://kobewullaert.github.io/files/CategoryTheory_IntroductionToposTheory.pdf): An Introduction to Elementary Topoi and Their Proof of Finite Cocompleteness.
+* [Category Theory](https://kobewullaert.github.io/files/CategoryTheory_IntroductionToposTheory.pdf): The Finite Cocompleteness of Elementary Topoi.
 * [Mathematical Logic](https://kobewullaert.github.io/files/MathematicalLogic_InternalLogicOfTopoi.pdf): The Internal Logic of Elementary Topoi (written in Dutch).
 * [Seminar Homological Algebra](https://kobewullaert.github.io/files/SeminarHomologicalAlgebra_NaturalNumbersObject.pdf): The Axiom of Infinity in Elementary Topoi.
 * [Seminar Analysis and Topology](https://kobewullaert.github.io/files/SeminarAnalysisAndTopologie_LocalicTopoi.pdf): Localic Topoi.
